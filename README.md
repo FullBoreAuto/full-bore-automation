@@ -1,10 +1,3 @@
-# full-bore-automation
-Proprietary hybrid local-GPU agentic infrastructure &amp; telemetry showcase. Carrier-grade GPON-style TDMA scheduling, 100% cold-session memory hydration, and deterministic safety circuit-breakers delivering ~95% cloud AI cost reduction on 8GB workstation GPUs.
-# Write clean README.md with Mermaid diagram and copy straight to clipboard
-$ReadmePath = "D:\_ProjectHub\Full Bore Automation\README.md"
-$BT = [char]96 + [char]96 + [char]96
-
-$Content = @"
 # Full Bore Automation — Hybrid Local-GPU Agentic Infrastructure
 
 **Carrier-grade systems engineering applied to autonomous AI: ~95% cloud token cost reduction, 100% cold-session memory hydration, and deterministic multi-barrier guardrails on standard 8GB workstation GPUs.**
@@ -21,7 +14,7 @@ By applying carrier telecommunications principles—**GPON-style TDMA timeslot s
 
 | Metric | Verified Production Benchmark |
 | :--- | :--- |
-| **Cloud Token Cost Reduction** | **~95% savings** (77 / 1,500 cloud AI credits consumed across **12+ hours** of continuous multi-agent development; `$0 overage) |
+| **Cloud Token Cost Reduction** | **~95% savings** (77 / 1,500 cloud AI credits consumed across **12+ hours** of continuous multi-agent development; $0 overage) |
 | **Unattended Autonomy** | **100 minutes zero-babysitting execution** (back-to-back 59-min and 41-min autonomous runs producing compiled, verified code) |
 | **Local Hardware Footprint** | **8.0 GB Dedicated VRAM** (45°C steady thermal profile, 1% host CPU overhead) running stock 3B–8B open-weight models |
 | **Cold-Session State Hydration** | **100% deterministic memory recovery** across model swaps and session resets with zero vector-database overhead |
@@ -31,7 +24,7 @@ By applying carrier telecommunications principles—**GPON-style TDMA timeslot s
 
 ## System Architecture
 
-${BT}mermaid
+```mermaid
 flowchart TD
     A[High-Level Engineering Goal] --> B[Cloud Supervisor: Decomposition & Audit]
     B --> C[TDMA Context & Token Budgeter]
@@ -42,7 +35,7 @@ flowchart TD
     F -- Fail --> H[Attempt Memory Circuit-Breaker & Auto-Rollback]
     H -->|Retry <= 3| D
     H -->|3-Strike Escalation| B
-${BT}
+```
 
 ---
 
@@ -79,8 +72,3 @@ Every autonomous execution step is wrapped in atomic state checkpoints, real-tim
 - **Fractional AI Systems Architecture:** Available for select remote infrastructure and agentic tooling engagements.
 
 **Connect:** [Nate Coffee on LinkedIn](https://linkedin.com) | Gillette, Wyoming
-"@
-
-$Content | Set-Content -Encoding UTF8 $ReadmePath
-$Content | Set-Clipboard
-Write-Host "[SUCCESS] Saved to $ReadmePath and copied to clipboard — press Ctrl+V in GitHub!" -ForegroundColor Green
