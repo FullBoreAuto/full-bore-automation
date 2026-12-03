@@ -57,9 +57,28 @@ Every autonomous execution step is wrapped in atomic state checkpoints, real-tim
 
 ## Visual Telemetry & Proof
 
-- ![Cloud Credit Efficiency](assets/credits_77_of_1500.png) — *77 / 1,500 cloud credits used across 12+ hours of multi-agent development*
-- ![RTX 2070 VRAM Residency & TDMA Bursts](assets/gpu_telemetry_split.png) — *Flatlined 8.0 GB VRAM residency at 45°C with rhythmic TDMA compute bursts*
-- ![Deterministic Safety Barrier Block](assets/safety_guard_block.png) — *Real-time deterministic correlation threshold block prior to execution*
+### Cloud Cost Efficiency (77 / 1,500 Credits Across 12+ Hours)
+![Cloud Credit Efficiency](assets/token%20usage%20after%2012%20hour%20run.jpg)
+*Only 77 out of 1,500 cloud AI credits consumed (~95% cost reduction, $0 overage) across 12+ hours of continuous multi-agent development.*
+
+### Real-Time Hardware Telemetry & TDMA VRAM Residency
+![RTX 2070 VRAM Residency & TDMA Bursts](assets/stock%20bots%20a%20open%20bell.jpg)
+*Flatlined 8.0 GB dedicated VRAM residency at 45°C on an NVIDIA RTX 2070 with rhythmic TDMA compute bursts and deterministic pre-filtering.*
+
+### Bounded Auto-Heal & Verification Architecture
+![Bounded Auto-Heal Flow](assets/Bounded-Auto-Heal-Flow.jpg)
+*Color-coded execution state machine enforcing pre-flight config audits, bounded 3-attempt auto-heal loops, and automated test gates before commit.*
+
+### Autonomous Self-Healing Test Loop
+![Autonomous Self-Healing Test Loop](assets/Custome-Automated-Self-Healing-Self-LearningCoding-Engine.jpg)
+*Closed-loop worker diagnosing a missing package init, patching it autonomously, and re-running unit tests to green.*
+
+### Live MCP Tool Bridge & High-Volume Execution Stream
+![Live MCP Tool Bridge](assets/Live-MCP-Unity-Server.jpg)
+*StreamableHTTP MCP server handling live multi-agent tool calls against the Unity Editor.*
+
+![MCP Session Execution Stream](assets/MCP-Session-Automated.jpg)
+*High-volume autonomous MCP execution stream across an unattended build session.*
 
 ---
 
