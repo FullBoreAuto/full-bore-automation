@@ -65,6 +65,10 @@ Every autonomous execution step is wrapped in atomic state checkpoints, real-tim
 ![RTX 2070 VRAM Residency & TDMA Bursts](assets/stock%20bots%20a%20open%20bell.jpg)
 *Flatlined 8.0 GB dedicated VRAM residency at 45°C on an NVIDIA RTX 2070 with rhythmic TDMA compute bursts and deterministic pre-filtering.*
 
+### Full-Session Autonomous Execution & Telemetry
+![Full-Market Autonomous Run](assets/Full-Market-Run.jpg)
+*End-to-end full-market-session autonomous execution run demonstrating sustained multi-agent orchestration, deterministic risk gating, and continuous state stability without manual intervention.*
+
 ### Bounded Auto-Heal & Verification Architecture
 ![Bounded Auto-Heal Flow](assets/Bounded-Auto-Heal-Flow.jpg)
 *Color-coded execution state machine enforcing pre-flight config audits, bounded 3-attempt auto-heal loops, and automated test gates before commit.*
@@ -100,4 +104,5 @@ To demonstrate the deterministic guardrails behind this architecture without exp
 - **Fractional AI Systems Architecture:** Available for select remote infrastructure and agentic tooling engagements.
 
 **Connect:** [Nate Coffee on LinkedIn](https://linkedin.com) | Gillette, Wyoming
+
 
