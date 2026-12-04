@@ -82,6 +82,15 @@ Every autonomous execution step is wrapped in atomic state checkpoints, real-tim
 
 ---
 
+## Sanitized Reference Patterns (`examples/`)
+
+To demonstrate the deterministic guardrails behind this architecture without exposing proprietary orchestration or trading IP, runnable standalone reference modules are included in [`examples/`](examples/):
+
+- **[`examples/tdma_frame_budgeter.py`](examples/tdma_frame_budgeter.py)** — Fixed-budget TDMA context frame slicer that enforces strict system/output token reservations so 3B–8B local workers never overflow 8GB VRAM.
+- **[`examples/deterministic_circuit_breaker.py`](examples/deterministic_circuit_breaker.py)** — SHA-256 attempt-fingerprinting circuit breaker that immediately blocks duplicate failed patches and escalates after three strikes.
+
+---
+
 ## Work With Full Bore Automation
 
 **Full Bore Automation** helps software teams, engineering firms, and industrial/telecom operators deploy private, low-cost AI infrastructure without leaking proprietary data to third-party clouds or paying runaway API bills.
@@ -91,3 +100,4 @@ Every autonomous execution step is wrapped in atomic state checkpoints, real-tim
 - **Fractional AI Systems Architecture:** Available for select remote infrastructure and agentic tooling engagements.
 
 **Connect:** [Nate Coffee on LinkedIn](https://linkedin.com) | Gillette, Wyoming
+
