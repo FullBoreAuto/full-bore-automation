@@ -1,6 +1,6 @@
 # Full Bore Automation — Hybrid Local-GPU Agentic Infrastructure
 
-**Carrier-grade systems engineering applied to autonomous AI: ~95% cloud token cost reduction, 100% cold-session memory hydration, and deterministic multi-barrier guardrails on standard 8GB workstation GPUs.**
+**Carrier-grade systems engineering applied to autonomous AI: sub-$1 cloud spend (77 / 1,500 monthly credits used across 12+ hours; ~95% cloud token cost reduction overage), 100% cold-session memory hydration, and deterministic multi-barrier guardrails on standard 8GB workstation GPUs.**
 
 > **Notice:** Core orchestration engines (AutoEngine), TDMA context schedulers, and proprietary Brain Center schemas are closed-source commercial IP owned by **Full Bore Automation** (Gillette, WY). This repository serves as a public architecture overview, telemetry showcase, and benchmark reference.
 
@@ -14,7 +14,7 @@ By applying carrier telecommunications principles—**GPON-style TDMA timeslot s
 
 | Metric | Verified Production Benchmark |
 | :--- | :--- |
-| **Cloud Token Cost Reduction** | **~95% savings** (77 / 1,500 cloud AI credits consumed across **12+ hours** of continuous multi-agent development; $0 overage) |
+| **Cloud Credit Efficiency** | **Sub-$1 cloud spend** (`77 / 1,500` monthly credits consumed across **12+ hours** of continuous multi-agent development; `1,423` credits preserved; `**~95% savings** (77 / 1,500 cloud AI credits consumed across **12+ hours** of continuous multi-agent development; $0 overage)` overage) |
 | **Unattended Autonomy** | **100 minutes zero-babysitting execution** (back-to-back 59-min and 41-min autonomous runs producing compiled, verified code) |
 | **Local Hardware Footprint** | **8.0 GB Dedicated VRAM** (45°C steady thermal profile, 1% host CPU overhead) running stock 3B–8B open-weight models |
 | **Cold-Session State Hydration** | **100% deterministic memory recovery** across model swaps and session resets with zero vector-database overhead |
@@ -59,7 +59,7 @@ Every autonomous execution step is wrapped in atomic state checkpoints, real-tim
 
 ### Cloud Cost Efficiency (77 / 1,500 Credits Across 12+ Hours)
 ![Cloud Credit Efficiency](assets/token%20usage%20after%2012%20hour%20run.jpg)
-*Only 77 out of 1,500 cloud AI credits consumed (~95% cost reduction, $0 overage) across 12+ hours of continuous multi-agent development.*
+*Only 77 out of 1,500 monthly cloud AI credits consumed (*Only 77 out of 1,500 cloud AI credits consumed (~95% cost reduction, $0 overage) across 12+ hours of continuous multi-agent development.* overage, 1,423 credits preserved) across 12+ hours of continuous multi-agent development.*
 
 ### Real-Time Hardware Telemetry & TDMA VRAM Residency
 ![RTX 2070 VRAM Residency & TDMA Bursts](assets/stock%20bots%20a%20open%20bell.jpg)
