@@ -65,9 +65,9 @@ Every autonomous execution step is wrapped in atomic state checkpoints, real-tim
 ![RTX 2070 VRAM Residency & TDMA Bursts](assets/stock%20bots%20a%20open%20bell.jpg)
 *Flatlined 8.0 GB dedicated VRAM residency at 45°C on an NVIDIA RTX 2070 with rhythmic TDMA compute bursts and deterministic pre-filtering.*
 
-### Full-Session Autonomous Execution & Telemetry
-![Full-Market Autonomous Run](assets/Full-Market-Run.jpg)
-*End-to-end full-market-session autonomous execution run demonstrating sustained multi-agent orchestration, deterministic risk gating, and continuous state stability without manual intervention.*
+### Full Stock Market Session Automated Run (5.6 Hrs Telemetry / 6.5-Hr Session)
+![Full Stock Market Session Automated Run](assets/Full-Market-Run.jpg)
+*Full 6.5-hour live stock market session executed autonomously from opening bell to close (5 hours 37 minutes of continuous 90%–100% GPU compute telemetry captured from 08:23–14:00 MST after delayed graph launch, dropping cleanly to 0.3% idle at market close)—demonstrating sustained 8GB VRAM stability, zero context rot, and uninterrupted multi-agent orchestration.*
 
 ### Bounded Auto-Heal & Verification Architecture
 ![Bounded Auto-Heal Flow](assets/Bounded-Auto-Heal-Flow.jpg)
@@ -104,5 +104,6 @@ To demonstrate the deterministic guardrails behind this architecture without exp
 - **Fractional AI Systems Architecture:** Available for select remote infrastructure and agentic tooling engagements.
 
 **Connect:** [Nate Coffee on LinkedIn](https://linkedin.com) | Gillette, Wyoming
+
 
 
